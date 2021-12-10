@@ -1,19 +1,16 @@
-# External Translator Wiki
-
 > Work in progress
 
 **THIS USERSCRIPT CANNOT DETECT ANY USAGE LIMIT!**
 
 [⮨ Home](./Home)
 
-- [External Translator Wiki](#external-translator-wiki)
-  - [Summary](#summary)
-  - [Azure Cognitive Services](#azure-cognitive-services)
-  - [DeepL Translate](#deepl-translate)
-  - [Google Cloud Translate](#google-cloud-translate)
-  - [MyMemory API](#mymemory-api)
-  - [Translate.com API](#translatecom-api)
-  - [Yandex Translator API](#yandex-translator-api)
+- [Summary](#summary)
+- [Azure Cognitive Services](#azure-cognitive-services)
+- [DeepL Translate](#deepl-translate)
+- [Google Cloud Translate](#google-cloud-translate)
+- [MyMemory API](#mymemory-api)
+- [Translate.com API](#translatecom-api)
+- [Yandex Translator API](#yandex-translator-api)
 
 ***
 
